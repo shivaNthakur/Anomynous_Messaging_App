@@ -42,9 +42,11 @@ Tech/pacakges/tools used
 # ZOD for schema validation
 # React-email: for email templates
 # NextAuth : for sign-in user authentication , now known as AuthJS
-
-
-
+# Shadcn / sooner/ input 
+# Axios
+# useHook-ts
+# embla carousel library
+# usecompletion
 
 
 
@@ -69,4 +71,21 @@ Folders
 # src/schemas: to contain validation Schemas / do validation before mongoose
 # emails: to kept email templates
 # src/types: to design custom types
+# src/app/(auth)/verify/[username] square bracket to capture dynamic data
 
+
+# src/app/(app)/{
+    dashboard/page.tsx,
+    {layout.tsx, page.tsx}
+} // We could use same layout in dashboard
+
+# src/app/u/[username]   // url to get through /u to get anomymous messag
+
+
+Postmant Testing
+# 7vid 23min // unique username
+
+
+
+
+# dashboard // we are accepting message or not is done using form so to maintain consistency we are using react-hook-form. // using watch // using setvalue
